@@ -1,0 +1,4 @@
+chess==1.11.2
+Pillow==13.0.0
+PyInstaller==6.22.3
+zstandard==0.25.0

@@ -1,0 +1,275 @@
+{
+  "type": "same-theme nearest-template classifier",
+  "neural_training": false,
+  "source": "human-labeled starting-position screenshot",
+  "templates": [
+    {
+      "file": "black_bishop_c8.png",
+      "label": "black_bishop"
+    },
+    {
+      "file": "black_bishop_f8.png",
+      "label": "black_bishop"
+    },
+    {
+      "file": "black_king_e8.png",
+      "label": "black_king"
+    },
+    {
+      "file": "black_knight_b8.png",
+      "label": "black_knight"
+    },
+    {
+      "file": "black_knight_g8.png",
+      "label": "black_knight"
+    },
+    {
+      "file": "black_pawn_a7.png",
+      "label": "black_pawn"
+    },
+    {
+      "file": "black_pawn_b7.png",
+      "label": "black_pawn"
+    },
+    {
+      "file": "black_pawn_c7.png",
+      "label": "black_pawn"
+    },
+    {
+      "file": "black_pawn_d7.png",
+      "label": "black_pawn"
+    },
+    {
+      "file": "black_pawn_e7.png",
+      "label": "black_pawn"
+    },
+    {
+      "file": "black_pawn_f7.png",
+      "label": "black_pawn"
+    },
+    {
+      "file": "black_pawn_g7.png",
+      "label": "black_pawn"
+    },
+    {
+      "file": "black_pawn_h7.png",
+      "label": "black_pawn"
+    },
+    {
+      "file": "black_queen_d8.png",
+      "label": "black_queen"
+    },
+    {
+      "file": "black_rook_a8.png",
+      "label": "black_rook"
+    },
+    {
+      "file": "black_rook_h8.png",
+      "label": "black_rook"
+    },
+    {
+      "file": "empty_a3.png",
+      "label": "empty"
+    },
+    {
+      "file": "empty_a4.png",
+      "label": "empty"
+    },
+    {
+      "file": "empty_a5.png",
+      "label": "empty"
+    },
+    {
+      "file": "empty_a6.png",
+      "label": "empty"
+    },
+    {
+      "file": "empty_b3.png",
+      "label": "empty"
+    },
+    {
+      "file": "empty_b4.png",
+      "label": "empty"
+    },
+    {
+      "file": "empty_b5.png",
+      "label": "empty"
+    },
+    {
+      "file": "empty_b6.png",
+      "label": "empty"
+    },
+    {
+      "file": "empty_c3.png",
+      "label": "empty"
+    },
+    {
+      "file": "empty_c4.png",
+      "label": "empty"
+    },
+    {
+      "file": "empty_c5.png",
+      "label": "empty"
+    },
+    {
+      "file": "empty_c6.png",
+      "label": "empty"
+    },
+    {
+      "file": "empty_d3.png",
+      "label": "empty"
+    },
+    {
+      "file": "empty_d4.png",
+      "label": "empty"
+    },
+    {
+      "file": "empty_d5.png",
+      "label": "empty"
+    },
+    {
+      "file": "empty_d6.png",
+      "label": "empty"
+    },
+    {
+      "file": "empty_e3.png",
+      "label": "empty"
+    },
+    {
+      "file": "empty_e4.png",
+      "label": "empty"
+    },
+    {
+      "file": "empty_e5.png",
+      "label": "empty"
+    },
+    {
+      "file": "empty_e6.png",
+      "label": "empty"
+    },
+    {
+      "file": "empty_f3.png",
+      "label": "empty"
+    },
+    {
+      "file": "empty_f4.png",
+      "label": "empty"
+    },
+    {
+      "file": "empty_f5.png",
+      "label": "empty"
+    },
+    {
+      "file": "empty_f6.png",
+      "label": "empty"
+    },
+    {
+      "file": "empty_g3.png",
+      "label": "empty"
+    },
+    {
+      "file": "empty_g4.png",
+      "label": "empty"
+    },
+    {
+      "file": "empty_g5.png",
+      "label": "empty"
+    },
+    {
+      "file": "empty_g6.png",
+      "label": "empty"
+    },
+    {
+      "file": "empty_h3.png",
+      "label": "empty"
+    },
+    {
+      "file": "empty_h4.png",
+      "label": "empty"
+    },
+    {
+      "file": "empty_h5.png",
+      "label": "empty"
+    },
+    {
+      "file": "empty_h6.png",
+      "label": "empty"
+    },
+    {
+      "file": "white_bishop_c1.png",
+      "label": "white_bishop"
+    },
+    {
+      "file": "white_bishop_f1.png",
+      "label": "white_bishop"
+    },
+    {
+      "file": "white_king_e1.png",
+      "label": "white_king"
+    },
+    {
+      "file": "white_knight_b1.png",
+      "label": "white_knight"
+    },
+    {
+      "file": "white_knight_g1.png",
+      "label": "white_knight"
+    },
+    {
+      "file": "white_pawn_a2.png",
+      "label": "white_pawn"
+    },
+    {
+      "file": "white_pawn_b2.png",
+      "label": "white_pawn"
+    },
+    {
+      "file": "white_pawn_c2.png",
+      "label": "white_pawn"
+    },
+    {
+      "file": "white_pawn_d2.png",
+      "label": "white_pawn"
+    },
+    {
+      "file": "white_pawn_e2.png",
+      "label": "white_pawn"
+    },
+    {
+      "file": "white_pawn_f2.png",
+      "label": "white_pawn"
+    },
+    {
+      "file": "white_pawn_g2.png",
+      "label": "white_pawn"
+    },
+    {
+      "file": "white_pawn_h2.png",
+      "label": "white_pawn"
+    },
+    {
+      "file": "white_queen_d1.png",
+      "label": "white_queen"
+    },
+    {
+      "file": "white_rook_a1.png",
+      "label": "white_rook"
+    },
+    {
+      "file": "white_rook_h1.png",
+      "label": "white_rook"
+    }
+  ],
+  "board_colors": [
+    [
+      235,
+      236,
+      208
+    ],
+    [
+      115,
+      149,
+      82
+    ]
+  ]
+}
