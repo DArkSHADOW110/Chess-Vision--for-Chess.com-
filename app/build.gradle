@@ -1,0 +1,18 @@
+plugins {
+    id 'com.android.application' version '8.8.0'
+}
+android {
+    namespace 'com.darkshadow.chessvision'
+    compileSdk 35
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    defaultConfig {
+        applicationId 'com.darkshadow.chessvision'
+        minSdk 23
+        targetSdk 35
+        versionCode 4
+        versionName '1.3'
+    }
+}
