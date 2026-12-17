@@ -1,0 +1,5 @@
+Recognition features derived from Lichess piece sets
+https://github.com/lichess-org/lila/tree/master/public/piece
+alpha, california, cardinal, cburnett, chessnut, fresca, leipzig,
+maestro, merida, pirouetti, staunty and tatiana.
+See the original sets for individual artist credits and terms.
