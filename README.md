@@ -7,7 +7,7 @@ Chess Vision reads a 2D chessboard from your screen and suggests a move for prac
 | Platform | Installer or portable app | Release notes and source |
 | --- | --- | --- |
 | Windows x64 | [ChessVision.exe](https://github.com/DArkSHADOW110/Chess-Vision--for-Chess.com-/releases/download/v6.0.0/ChessVision.exe) | [Windows v6](https://github.com/DArkSHADOW110/Chess-Vision--for-Chess.com-/releases/tag/v6.0.0) |
-| Android 6.0+ | [ChessVision-Android-v2.0.apk](https://github.com/DArkSHADOW110/Chess-Vision--for-Chess.com-/releases/download/android-v2.0.0/ChessVision-Android-v2.0.apk) | [Android v2.0](https://github.com/DArkSHADOW110/Chess-Vision--for-Chess.com-/releases/tag/android-v2.0.0) |
+| Android 6.0+ | [ChessVision-Android-v2.1.apk](https://github.com/DArkSHADOW110/Chess-Vision--for-Chess.com-/releases/download/android-v2.1.0/ChessVision-Android-v2.1.apk) | [Android v2.1](https://github.com/DArkSHADOW110/Chess-Vision--for-Chess.com-/releases/tag/android-v2.1.0) |
 
 Check the SHA-256 in each release before running the download. The Android APK uses the same debug signing certificate as v1.3 for upgrade compatibility.
 
@@ -16,7 +16,8 @@ Check the SHA-256 in each release before running the download. The Android APK u
 1. Install the APK and select the colour at the bottom of the board.
 2. Choose **Allow floating popup**, then **Start screen capture**. If overlays are unavailable, choose **Use notifications instead** and allow notifications.
 3. Approve the Android screen sharing prompt. Open the practice board and drag the popup away from the squares.
-4. If asked, choose **My turn** or **Opponent**. Tap the preview to fold it away. Tap **×** or **Stop** in the notification to end capture.
+4. If detection stalls, tap the popup and choose **Select board**. Drag between opposite corners or tap the centre of a full-width portrait board.
+5. If asked, choose **My turn** or **Opponent**. Tap the preview to fold it away. Tap **×** or **Stop** in the notification to end capture.
 
 The Android app uses its own offline Java engine with a 250 ms search target. It reuses capture buffers and recalculates matches for changed squares. Processing time depends on the phone. Protected windows, manufacturer restrictions and disabled notifications can interrupt capture or hide results.
 
@@ -36,4 +37,4 @@ When joining midgame, confirm the bottom colour and turn. A screenshot cannot al
 
 ## Build the released versions
 
-Use the matching source snapshot for [Windows v6](https://github.com/DArkSHADOW110/Chess-Vision--for-Chess.com-/tree/v6.0.0) or [Android v2.0](https://github.com/DArkSHADOW110/Chess-Vision--for-Chess.com-/tree/android-v2.0.0). Each tag contains its own build instructions. The default branch retains earlier prototype files.
+Use the matching source snapshot for [Windows v6](https://github.com/DArkSHADOW110/Chess-Vision--for-Chess.com-/tree/v6.0.0) or [Android v2.1](https://github.com/DArkSHADOW110/Chess-Vision--for-Chess.com-/tree/android-v2.1.0). Each tag contains its own build instructions. The default branch retains earlier prototype files.
